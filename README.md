@@ -12,3 +12,6 @@ py main.py
 ```
 
 Учебный проект, аудит не проходил
+
+
+![Uploading image_ab4a0fa094fb4510.png…]()
