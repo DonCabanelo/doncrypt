@@ -14,5 +14,6 @@ py main.py
 Учебный проект, аудит не проходил
 
 
-<img width="1181" height="881" alt="image_4f1b3f5a8c9974c3" src="https://github.com/user-attachments/assets/5f6c9ede-1bbd-49a8-9d6e-77ab15241501" />
+<img width="1016" height="774" alt="image_f0bd53c34acb3291" src="https://github.com/user-attachments/assets/48304be4-500f-4990-956d-d8c283418f17" />
+
 
